@@ -11,7 +11,7 @@ import {
     schedulerConfig,
     utilizationConfig,
     workspaceTypeOptions
-} from './schedulerProConfig';
+} from './schedulerConfig';
 
 const scheduler = new Scheduler({
     ...schedulerConfig,

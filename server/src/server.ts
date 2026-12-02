@@ -10,7 +10,7 @@ loadEnv();
 const PORT = Number(process.env.PORT || 1339);
 const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:5173';
 const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017';
-const MONGODB_DB = process.env.MONGODB_DB || 'workspace_scheduler2';
+const MONGODB_DB = process.env.MONGODB_DB || 'bryntum-scheduler';
 
 const app = express();
 app.use(cors({
