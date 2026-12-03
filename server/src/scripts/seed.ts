@@ -4,7 +4,7 @@ import { createMongoClient } from '../lib/mongo.js';
 loadEnv();
 
 const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017';
-const MONGODB_DB = process.env.MONGODB_DB || 'workspace_scheduler2';
+const MONGODB_DB = process.env.MONGODB_DB || 'bryntum-scheduler';
 
 const client = createMongoClient(MONGODB_URI);
 
